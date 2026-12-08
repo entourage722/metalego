@@ -934,28 +934,26 @@
     text-align:center;
   }
   footer .foot-contact{margin-bottom:10px; font-weight:700; color:#fff;}
-  footer .foot-disclaimer{max-width:760px; margin:0 auto 12px; font-size:12px; line-height:1.7; color:#ddd;}
-  footer .foot-disclaimer b{color:#fff;}
 
-  /* ---------- 非官方聲明橫幅 ---------- */
-  .disclaimer-wrap{max-width:1180px; margin:14px auto 0; padding:0 16px;}
-  .disclaimer-banner{
+  /* ---------- 非官方聲明（頁尾紅框） ---------- */
+  footer .disclaimer-banner{
+    max-width:760px;
+    margin:4px auto 14px;
     background:#fff;
-    border:3px solid var(--ink);
-    border-left:10px solid var(--red);
+    border:3px solid var(--red);
     border-radius:8px;
-    box-shadow:var(--shadow-sm);
-    padding:10px 14px;
+    box-shadow:0 0 0 3px rgba(210,0,31,.25);
+    padding:12px 16px;
     font-size:13px;
-    line-height:1.65;
+    line-height:1.7;
     color:var(--ink);
+    text-align:left;
   }
-  .disclaimer-banner strong{color:var(--red-dark);}
-  .disclaimer-banner .en{display:block; margin-top:3px; font-size:11.5px; color:#555;}
+  footer .disclaimer-banner strong{color:var(--red-dark);}
+  footer .disclaimer-banner .en{display:block; margin-top:4px; font-size:11.5px; color:#555;}
   @media (max-width:600px){
-    .disclaimer-wrap{margin-top:10px; padding:0 10px;}
-    .disclaimer-banner{font-size:12px; padding:8px 10px;}
-    .disclaimer-banner .en{font-size:11px;}
+    footer .disclaimer-banner{font-size:12px; padding:10px 12px; margin:4px 4px 12px;}
+    footer .disclaimer-banner .en{font-size:11px;}
   }
   footer .foot-links a{margin:0 6px; color:#bbb;}
   footer .foot-links a:hover{color:var(--yellow);}
@@ -1017,13 +1015,6 @@
         </div>
       </div>
     </nav>
-  </div>
-
-  <div class="disclaimer-wrap">
-    <div class="disclaimer-banner" role="note" aria-label="非官方聲明">
-      <strong>重要聲明：</strong>本站為獨立經營的樂高商品零售網站，<strong>並非 LEGO 集團（The LEGO Group）官方網站</strong>，與 LEGO 集團無任何關聯，也未獲其授權、贊助或背書。LEGO® 及樂高為 LEGO 集團之商標。
-      <span class="en">This is an independent reseller website. It is not the official LEGO® website and is not affiliated with, authorized, sponsored or endorsed by the LEGO Group. LEGO® is a trademark of the LEGO Group.</span>
-    </div>
   </div>
 
   <div class="layout">
@@ -1187,9 +1178,9 @@
     <div class="foot-links">
       <a href="#" id="about-link-footer">關於本店</a>｜<a href="privacy.html">隱私權說明</a>｜<a href="#">常見問題</a>
     </div>
-    <div class="foot-disclaimer">
-      <b>非官方聲明：</b>本站為獨立經營的樂高商品零售網站，並非 LEGO 集團官方網站，與 LEGO 集團無任何關聯，亦未獲其授權、贊助或背書。LEGO®、樂高及相關標誌為 LEGO 集團之商標，本站僅為說明所販售商品而使用，不代表任何官方關係。<br>
-      This is an independent reseller website, not affiliated with, authorized, sponsored or endorsed by the LEGO Group. LEGO® is a trademark of the LEGO Group.
+    <div class="disclaimer-banner" role="note" aria-label="非官方聲明">
+      <strong>重要聲明：</strong>本站為獨立經營的樂高商品零售網站，<strong>並非 LEGO 集團（The LEGO Group）官方網站</strong>，與 LEGO 集團無任何關聯，也未獲其授權、贊助或背書。LEGO® 及樂高為 LEGO 集團之商標。
+      <span class="en">This is an independent reseller website. It is not the official LEGO® website and is not affiliated with, authorized, sponsored or endorsed by the LEGO Group. LEGO® is a trademark of the LEGO Group.</span>
     </div>
     <div style="font-size:11px; opacity:.7; margin-bottom:4px;">vipmetatoy｜vipmetatoy.com</div>
     <div>© vipmetatoy｜Since 2026・樂高拆售與整套現貨專門</div>
